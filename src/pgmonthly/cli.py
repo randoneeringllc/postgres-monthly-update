@@ -38,12 +38,18 @@ def write_outputs(
 ) -> tuple[Path, Path]:
     json_path = out_dir / f"{month}.json"
     md_path = out_dir / f"{month}.md"
-    # The markdown draft gets hand edits, so never clobber it silently.
-    if md_path.exists() and not force:
-        raise FileExistsError(f"{md_path} exists; pass --force to overwrite it")
+    json_text = report.model_dump_json(indent=2) + "\n"
+    md_text = render_markdown(report)
     out_dir.mkdir(parents=True, exist_ok=True)
-    json_path.write_text(report.model_dump_json(indent=2) + "\n", encoding="utf-8")
-    md_path.write_text(render_markdown(report), encoding="utf-8")
+    # The markdown draft gets hand edits, so never clobber it silently.
+    try:
+        with md_path.open("w" if force else "x", encoding="utf-8") as draft:
+            draft.write(md_text)
+    except FileExistsError as exc:
+        raise FileExistsError(
+            f"{md_path} exists; pass --force to overwrite it"
+        ) from exc
+    json_path.write_text(json_text, encoding="utf-8")
     return json_path, md_path
 
 

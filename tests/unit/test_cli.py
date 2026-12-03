@@ -6,6 +6,7 @@ from pathlib import Path
 import pytest
 
 from pgmonthly.cli import generate, main, write_outputs
+from pgmonthly.render import render_markdown
 from pgmonthly.sources.news import ARCHIVE_URL
 from pgmonthly.sources.roadmap import ROADMAP_URL
 from pgmonthly.sources.security import SECURITY_URL
@@ -50,11 +51,32 @@ def test_write_outputs_and_refuses_overwrite(
         fake_fetch, meeting_window(2026, 12), datetime(2026, 12, 2, tzinfo=UTC)
     )
     json_path, md_path = write_outputs(report, tmp_path, "2026-12")
-    assert json.loads(json_path.read_text())["schema_version"] == 1
+    original_json = json_path.read_bytes()
+    assert json.loads(original_json)["schema_version"] == 1
     assert md_path.read_text().startswith("# Postgres Monthly Update: December 2026")
+    hand_edit = "Editor's draft\n"
+    md_path.write_text(hand_edit, encoding="utf-8")
+    report.generated_at = datetime(2026, 12, 3, tzinfo=UTC)
+
     with pytest.raises(FileExistsError, match="--force"):
         write_outputs(report, tmp_path, "2026-12")
+    assert md_path.read_text(encoding="utf-8") == hand_edit
+    assert json_path.read_bytes() == original_json
+
     write_outputs(report, tmp_path, "2026-12", force=True)
+    assert md_path.read_text(encoding="utf-8") == render_markdown(report)
+
+
+def test_write_outputs_skips_json_when_markdown_write_fails(
+    fake_fetch: Callable[[str], str], tmp_path: Path
+) -> None:
+    report = generate(
+        fake_fetch, meeting_window(2026, 12), datetime(2026, 12, 2, tzinfo=UTC)
+    )
+    (tmp_path / "2026-12.md").mkdir()
+    with pytest.raises(IsADirectoryError):
+        write_outputs(report, tmp_path, "2026-12", force=True)
+    assert not (tmp_path / "2026-12.json").exists()
 
 
 def test_main_rejects_bad_month(capsys: pytest.CaptureFixture[str]) -> None:
