@@ -68,12 +68,9 @@ def _versions(report: Report) -> list[str]:
         "|---|---|---|---|",
     ]
     for v in report.versions:
-        if v.supported:
-            status = "Yes"
-        elif v in report.eol_in_window:
-            status = "No (EOL this window)"
-        else:
-            status = "No"
+        status = "Yes" if v.supported else "No"
+        if v in report.eol_in_window:
+            status += " (EOL this window)"
         lines.append(
             f"| {v.major} | {v.current_minor} | {status} "
             f"| {fmt_date(v.final_release)} |"
@@ -99,7 +96,7 @@ def _heads_up(report: Report) -> list[str]:
         )
     upcoming = [d for d in report.roadmap.next_minors if d >= report.window.meeting]
     if upcoming:
-        lines.append(f"- Next scheduled minor release: {fmt_date(upcoming[0])}")
+        lines.append(f"- Next scheduled minor release: {fmt_date(min(upcoming))}")
     lines.append(
         f"- Next major release: PostgreSQL {report.roadmap.next_major}, "
         f"planned for {report.roadmap.next_major_target}"

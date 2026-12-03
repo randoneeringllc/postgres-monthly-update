@@ -149,5 +149,23 @@ def test_render_empty_sections_and_release_this_week() -> None:
     assert "- Minor release scheduled this week: Feb 11, 2027\n" in output
 
 
+def test_render_supported_version_with_eol_in_window() -> None:
+    version = PG14.model_copy(update={"supported": True})
+    report = REPORT.model_copy(
+        update={"versions": [version], "eol_in_window": [version]}
+    )
+    lines = render_markdown(report).splitlines()
+    assert "| 14 | 14.25 | Yes (EOL this window) | Nov 12, 2026 |" in lines
+
+
+def test_render_earliest_next_minor_from_unordered_dates() -> None:
+    roadmap = REPORT.roadmap.model_copy(
+        update={"next_minors": [date(2027, 5, 13), date(2027, 2, 11)]}
+    )
+    report = REPORT.model_copy(update={"roadmap": roadmap})
+    lines = render_markdown(report).splitlines()
+    assert "- Next scheduled minor release: Feb 11, 2027" in lines
+
+
 def test_fmt_date() -> None:
     assert fmt_date(date(2026, 12, 8)) == "Dec 8, 2026"
