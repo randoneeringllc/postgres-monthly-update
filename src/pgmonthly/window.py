@@ -14,7 +14,7 @@ def second_tuesday(year: int, month: int) -> date:
 
 
 def parse_month(value: str) -> tuple[int, int]:
-    match = MONTH_PATTERN.match(value)
+    match = MONTH_PATTERN.fullmatch(value)
     if match is None or not 1 <= int(match.group(2)) <= 12:
         raise ValueError(f"month must be YYYY-MM with month 01-12, got {value!r}")
     return int(match.group(1)), int(match.group(2))

@@ -55,7 +55,9 @@ def test_parse_month_valid(value: str, expected: tuple[int, int]) -> None:
     assert parse_month(value) == expected
 
 
-@pytest.mark.parametrize("value", ["2026-13", "2026-00", "202612", "Dec 2026"])
+@pytest.mark.parametrize(
+    "value", ["2026-13", "2026-00", "202612", "Dec 2026", "2026-12\n"]
+)
 def test_parse_month_invalid(value: str) -> None:
     with pytest.raises(ValueError, match="YYYY-MM"):
         parse_month(value)
