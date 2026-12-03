@@ -23,6 +23,15 @@ def test_parse_versioning(fixture_html: Callable[[str], str]) -> None:
     assert [v.major for v in versions if v.supported] == ["19", "18", "17", "16", "15"]
 
 
+def test_parse_versioning_rejects_empty_supported_cell() -> None:
+    html = (
+        "<table><tbody><tr><td>19</td><td>19.0</td><td></td>"
+        "<td>November 19, 2026</td><td>November 19, 2031</td></tr></tbody></table>"
+    )
+    with pytest.raises(SourceParseError, match="Supported"):
+        parse_versioning(html)
+
+
 def test_parse_versioning_rejects_bad_date() -> None:
     html = (
         "<table><tbody><tr><td>19</td><td>19.0</td><td>Yes</td>"

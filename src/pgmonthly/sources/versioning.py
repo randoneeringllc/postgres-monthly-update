@@ -27,6 +27,11 @@ def parse_versioning(html: str, url: str = VERSIONING_URL) -> list[Version]:
             raise SourceParseError(
                 url, f"expected 5 columns per version row, found {len(cells)}"
             )
+        if cells[2] not in {"Yes", "No"}:
+            raise SourceParseError(
+                url,
+                f"expected Supported 'Yes' or 'No' for version {cells[0]}, got {cells[2]!r}",
+            )
         versions.append(
             Version(
                 major=cells[0],
