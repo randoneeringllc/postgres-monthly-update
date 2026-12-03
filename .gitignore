@@ -2,3 +2,7 @@
 __pycache__/
 .pytest_cache/
 .ruff_cache/
+
+# Agent planning and review scratch
+.superpowers/
+docs/superpowers/
