@@ -34,6 +34,17 @@ def test_parse_security_reads_all_rows(fixture_html: Callable[[str], str]) -> No
     assert max(cve.cvss or 0.0 for cve in cves) >= 8.8
 
 
+@pytest.mark.parametrize("score", ["NaN", "11"])
+def test_parse_security_rejects_invalid_numeric_cvss(
+    fixture_html: Callable[[str], str], score: str
+) -> None:
+    url = "https://example.org/support/security/"
+    html = fixture_html("security.html").replace(">4.3</a>", f">{score}</a>", 1)
+    with pytest.raises(SourceParseError, match=f"bad CVSS score '{score}'") as exc_info:
+        parse_security(html, url)
+    assert exc_info.value.url == url
+
+
 def test_parse_security_rejects_missing_table() -> None:
     with pytest.raises(SourceParseError, match="CVE table"):
         parse_security("<html><body><p>moved</p></body></html>")

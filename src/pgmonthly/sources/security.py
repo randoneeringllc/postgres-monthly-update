@@ -25,6 +25,8 @@ def _parse_row(cells: list[LexborNode], url: str) -> Cve:
             cvss = float(text)
         except ValueError as exc:
             raise SourceParseError(url, f"bad CVSS score {text!r}") from exc
+        if not 0.0 <= cvss <= 10.0:
+            raise SourceParseError(url, f"bad CVSS score {text!r}")
     vector = cells[3].css_first("span.cvssvector")
     return Cve(
         id=squash(cve_link.text()),

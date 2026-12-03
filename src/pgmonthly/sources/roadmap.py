@@ -32,14 +32,16 @@ def _minor_date(text: str, url: str) -> date:
 
 def parse_roadmap(html: str, url: str = ROADMAP_URL) -> Roadmap:
     tree = LexborHTMLParser(html)
-    minors = _section(tree, "Upcoming minor releases", "ul", url)
+    minors = _section(tree, "Upcoming minor releases", "ul", url).css("li")
+    if not minors:
+        raise SourceParseError(url, "expected at least one upcoming minor release date")
     major = squash(_section(tree, "Next major release", "p", url).text())
     version = MAJOR_VERSION.search(major)
     target = MAJOR_TARGET.search(major)
     if version is None or target is None:
         raise SourceParseError(url, f"could not read next major from {major!r}")
     return Roadmap(
-        next_minors=[_minor_date(li.text(), url) for li in minors.css("li")],
+        next_minors=[_minor_date(li.text(), url) for li in minors],
         next_major=version.group(1),
         next_major_target=target.group(1).strip(),
     )

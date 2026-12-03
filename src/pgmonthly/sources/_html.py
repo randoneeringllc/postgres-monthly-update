@@ -15,7 +15,7 @@ def absolute(node: LexborNode, page_url: str) -> str:
     href = node.attributes.get("href")
     if not href:
         raise SourceParseError(page_url, f"expected href on <{node.tag}>")
-    return urljoin(BASE_URL, href)
+    return urljoin(page_url, href)
 
 
 def next_sibling_tag(node: LexborNode, tag: str) -> LexborNode | None:

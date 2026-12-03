@@ -43,11 +43,14 @@ def test_parse_news_page_rejects_empty_page() -> None:
         parse_news_page("<html><body></body></html>", ARCHIVE_URL)
 
 
+@pytest.mark.parametrize("older_label", ["Older news...", "Older news"])
 def test_collect_news_follows_pages_until_since(
-    fixture_html: Callable[[str], str],
+    fixture_html: Callable[[str], str], older_label: str
 ) -> None:
     pages = {
-        ARCHIVE_URL: fixture_html("news_page1.html"),
+        ARCHIVE_URL: fixture_html("news_page1.html").replace(
+            "Older news...", older_label
+        ),
         PAGE2_URL: fixture_html("news_page2.html"),
     }
     calls: list[str] = []
@@ -64,6 +67,21 @@ def test_collect_news_follows_pages_until_since(
     assert [item.posted for item in items] == sorted(
         (item.posted for item in items), reverse=True
     )
+
+
+def test_collect_news_rejects_archive_ending_before_since(
+    fixture_html: Callable[[str], str],
+) -> None:
+    page = fixture_html("news_page1.html").replace(
+        '<a class="btn btn-primary" href="/about/newsarchive/-/20261118/">'
+        "Older news...</a>",
+        "",
+    )
+    with pytest.raises(
+        SourceParseError, match="archive ended before reaching 2026-11-10"
+    ) as exc_info:
+        collect_news({ARCHIVE_URL: page}.__getitem__, since=date(2026, 11, 10))
+    assert exc_info.value.url == ARCHIVE_URL
 
 
 def test_collect_news_stops_at_page_limit(

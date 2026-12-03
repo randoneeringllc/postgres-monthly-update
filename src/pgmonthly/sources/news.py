@@ -10,6 +10,7 @@ from pgmonthly.sources._html import BASE_URL, absolute, next_sibling_tag, squash
 
 ARCHIVE_URL = f"{BASE_URL}/about/newsarchive/"
 AUTHOR_PREFIX = re.compile(r"^Posted on\s+by\s+")
+OLDER_ARCHIVE_PATH = re.compile(r"/about/newsarchive/-/\d{8}/")
 
 
 def _teaser(date_div: LexborNode) -> str:
@@ -52,7 +53,11 @@ def parse_news_page(html: str, url: str) -> tuple[list[NewsItem], str | None]:
         raise SourceParseError(url, "found no news entries (h2.news)")
     items = [_parse_item(heading, url) for heading in headings]
     older = next(
-        (a for a in tree.css("a.btn") if a.text().strip() == "Older news..."),
+        (
+            a
+            for a in tree.css("a[href]")
+            if OLDER_ARCHIVE_PATH.fullmatch(a.attributes["href"] or "")
+        ),
         None,
     )
     return items, absolute(older, url) if older is not None else None
@@ -65,8 +70,12 @@ def collect_news(fetch: Fetch, since: date, max_pages: int = 20) -> list[NewsIte
         items, older = parse_news_page(fetch(url), url)
         for item in items:
             seen.setdefault(item.url, item)
-        if older is None or min(item.posted for item in items) < since:
+        if min(item.posted for item in items) < since:
             break
+        if older is None:
+            raise SourceParseError(
+                url, f"archive ended before reaching {since.isoformat()}"
+            )
         url = older
     else:
         raise SourceParseError(
