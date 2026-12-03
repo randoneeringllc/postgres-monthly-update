@@ -1,7 +1,7 @@
 # pgmonthly Design
 
 Date: 2026-12-02
-Status: Approved in chat, pending spec review
+Status: Approved; implemented per docs/superpowers/plans/2026-12-02-pgmonthly.md
 
 ## Goal
 
@@ -74,8 +74,8 @@ Managed with `uv`.
 ```python
 class Window:     since: date, until: date, meeting: date
 class NewsItem:   title: str, url: str, posted: date, author: str,
-                  category: str, summary: str
-class Cve:        id: str, url: str, announcement_url: str,
+                  categories: list[str], summary: str
+class Cve:        id: str, url: str, announcement_url: str | None,
                   affected: list[str], fixed_in: list[str], component: str,
                   cvss: float | None, vector: str | None, description: str
 class Version:    major: str, current_minor: str, supported: bool,
@@ -91,14 +91,14 @@ class Report:     schema_version: int, generated_at: datetime, window: Window,
 
 Build rules:
 
-- `releases`: news in window with category `PostgreSQL Project`.
+- `releases`: news in window whose `categories` contains `PostgreSQL Project`.
 - `cves`: CVEs whose `announcement_url` matches a news item posted in window.
   The security page has no per-CVE date, so the announcement is the date source.
 - `news`: all other news in window.
 - `versions`: supported versions plus any with `final_release` in window.
 - `upcoming_eol`: supported versions with `final_release` within 12 months of the meeting.
 - `eol_in_window`: versions with `final_release` inside the window.
-- `minor_release_this_week`: first `next_minors` date within 7 days after the meeting, else null.
+- `minor_release_this_week`: first `next_minors` date from meeting day through meeting day + 7 days, inclusive, else null.
 - `schema_version` starts at 1.
 
 ## Markdown Draft
@@ -127,7 +127,9 @@ Build rules:
 
 - Each parser raises `SourceParseError` with the URL and expectation when it finds no rows or an unexpected column count.
 - HTTP failures raise with URL and status.
-- No partial report gets written; JSON and markdown are written only after a full build.
+- JSON and markdown are written only after a full build.
+- Refuses to overwrite an existing `updates/YYYY-MM.md` unless `--force` is passed.
+- Markdown is written first with exclusive create; JSON is written only after the markdown succeeds.
 
 ## Testing
 

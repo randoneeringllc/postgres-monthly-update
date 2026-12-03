@@ -1,0 +1,1311 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-03T03:51:52.412777Z",
+  "window": {
+    "since": "2026-11-10",
+    "until": "2026-12-07",
+    "meeting": "2026-12-08"
+  },
+  "releases": [
+    {
+      "title": "PostgreSQL 19 Released!",
+      "url": "https://www.postgresql.org/about/news/postgresql-19-released-3449/",
+      "posted": "2026-11-19",
+      "author": "PostgreSQL Global Development Group",
+      "categories": [
+        "PostgreSQL Project"
+      ],
+      "summary": "November 19, 2026 - The PostgreSQL Global Development Group today announced the release of PostgreSQL 19, the latest version of …"
+    },
+    {
+      "title": "PostgreSQL 18.7, 17.12, 16.16, 15.20, 14.25, and 19 RC 2 Released!",
+      "url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "posted": "2026-11-12",
+      "author": "PostgreSQL Global Development Group",
+      "categories": [
+        "PostgreSQL Project",
+        "Security"
+      ],
+      "summary": "The PostgreSQL Global Development Group has released an update to all supported versions of PostgreSQL, including 18.7, 17.12, 16.16, 15.20, …"
+    }
+  ],
+  "cves": [
+    {
+      "id": "CVE-2026-120151",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-120151/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "core server",
+      "cvss": 8.8,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "description": "PostgreSQL plpgsql record-field type confusion executes arbitrary code"
+    },
+    {
+      "id": "CVE-2026-120150",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-120150/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "core server",
+      "cvss": 8.8,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "description": "PostgreSQL expanded-record domain-check use-after-free executes arbitrary code"
+    },
+    {
+      "id": "CVE-2026-120149",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-120149/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "core server",
+      "cvss": 8.8,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "description": "PostgreSQL FDW batch-insert mismatch executes arbitrary code"
+    },
+    {
+      "id": "CVE-2026-120147",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-120147/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "contrib module",
+      "cvss": 8.8,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "description": "PostgreSQL dblink reentrant disconnect use-after-free executes arbitrary code"
+    },
+    {
+      "id": "CVE-2026-120145",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-120145/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "core server",
+      "cvss": 8.8,
+      "vector": "AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "description": "PostgreSQL logical replication can write to subscriber system catalogs, executing arbitrary code"
+    },
+    {
+      "id": "CVE-2026-120144",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-120144/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18"
+      ],
+      "fixed_in": [
+        "18.7"
+      ],
+      "component": "core server",
+      "cvss": 8.8,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "description": "PostgreSQL type-cache invalidation gap executes arbitrary code"
+    },
+    {
+      "id": "CVE-2026-120143",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-120143/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "core server",
+      "cvss": 8.8,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "description": "PostgreSQL transition-table cursor use-after-free executes arbitrary code"
+    },
+    {
+      "id": "CVE-2026-120142",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-120142/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12"
+      ],
+      "component": "core server",
+      "cvss": 8.8,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "description": "PostgreSQL dropped-column type confusion executes arbitrary code"
+    },
+    {
+      "id": "CVE-2026-120141",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-120141/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "core server",
+      "cvss": 8.8,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "description": "PostgreSQL materialized set-returning function type confusion executes arbitrary code"
+    },
+    {
+      "id": "CVE-2026-120139",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-120139/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "core server",
+      "cvss": 8.8,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "description": "PostgreSQL tuple-size integer wraparound executes arbitrary code"
+    },
+    {
+      "id": "CVE-2026-116336",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-116336/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "core server",
+      "cvss": 8.8,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "description": "PostgreSQL REINDEX CONCURRENTLY does not block DROP INDEX during index functions"
+    },
+    {
+      "id": "CVE-2026-116335",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-116335/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "core server",
+      "cvss": 8.8,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "description": "PostgreSQL commutator or negator result-type confusion executes arbitrary code"
+    },
+    {
+      "id": "CVE-2026-116332",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-116332/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "core server",
+      "cvss": 8.8,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "description": "PostgreSQL portal setup use-after-free executes arbitrary code"
+    },
+    {
+      "id": "CVE-2026-116331",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-116331/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "core server",
+      "cvss": 8.8,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "description": "PostgreSQL min/max aggregate type confusion executes arbitrary code"
+    },
+    {
+      "id": "CVE-2026-116330",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-116330/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "client",
+      "cvss": 8.8,
+      "vector": "AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "description": "PostgreSQL pg_dump tar restore.sql fails to block psql command injection"
+    },
+    {
+      "id": "CVE-2026-116329",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-116329/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18"
+      ],
+      "fixed_in": [
+        "18.7"
+      ],
+      "component": "core server",
+      "cvss": 8.8,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "description": "PostgreSQL statistics import type confusion executes arbitrary code"
+    },
+    {
+      "id": "CVE-2026-116328",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-116328/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16"
+      ],
+      "component": "core server",
+      "cvss": 8.8,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "description": "PostgreSQL generation memory context integer wraparound executes arbitrary code"
+    },
+    {
+      "id": "CVE-2026-116326",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-116326/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "core server",
+      "cvss": 8.8,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "description": "PostgreSQL plperl tied-object exceptions follow stale sigjmp_buf"
+    },
+    {
+      "id": "CVE-2026-116323",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-116323/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "core server",
+      "cvss": 8.8,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "description": "PostgreSQL pltcl reentrant result conversion use-after-free executes arbitrary code"
+    },
+    {
+      "id": "CVE-2026-116320",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-116320/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "core server",
+      "cvss": 8.8,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "description": "PostgreSQL plperl array and hash conversion use-after-free executes arbitrary code"
+    },
+    {
+      "id": "CVE-2026-116319",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-116319/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "core server",
+      "cvss": 8.8,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "description": "PostgreSQL plperl reentrant return_next() use-after-free executes arbitrary code"
+    },
+    {
+      "id": "CVE-2026-116318",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-116318/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18"
+      ],
+      "fixed_in": [
+        "18.7"
+      ],
+      "component": "client",
+      "cvss": 8.8,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "description": "PostgreSQL pg_dump not-null constraint name allows SQL injection"
+    },
+    {
+      "id": "CVE-2026-116317",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-116317/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "core server",
+      "cvss": 8.8,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "description": "PostgreSQL ts_rank_cd() heap buffer overflow may execute arbitrary code"
+    },
+    {
+      "id": "CVE-2026-116316",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-116316/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "core server",
+      "cvss": 8.8,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "description": "PostgreSQL security-restricted operations can create types in pg_temp, which later queries of the session find"
+    },
+    {
+      "id": "CVE-2026-116315",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-116315/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "core server",
+      "cvss": 8.8,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "description": "PostgreSQL tsvector_delete() heap buffer overflow executes arbitrary code"
+    },
+    {
+      "id": "CVE-2026-116314",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-116314/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "client",
+      "cvss": 8.8,
+      "vector": "AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "description": "PostgreSQL pg_restore executes arbitrary code due to missing non-plain archive validation"
+    },
+    {
+      "id": "CVE-2026-116309",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-116309/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "core server",
+      "cvss": 8.8,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "description": "PostgreSQL plperl blessed-reference type confusion may execute arbitrary code"
+    },
+    {
+      "id": "CVE-2026-116307",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-116307/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "core server",
+      "cvss": 8.8,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "description": "PostgreSQL plperl prepared-query use-after-free executes arbitrary code"
+    },
+    {
+      "id": "CVE-2026-116306",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-116306/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "core server",
+      "cvss": 8.8,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "description": "PostgreSQL composite-type change during field assignment executes arbitrary code"
+    },
+    {
+      "id": "CVE-2026-116304",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-116304/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "core server",
+      "cvss": 8.8,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "description": "PostgreSQL parallel RECORD typmod use-after-free executes arbitrary code"
+    },
+    {
+      "id": "CVE-2026-18447",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-18447/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "core server",
+      "cvss": 8.8,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "description": "PostgreSQL output parameter type confusion executes arbitrary code"
+    },
+    {
+      "id": "CVE-2026-6460",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-6460/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "core server",
+      "cvss": 8.8,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "description": "PostgreSQL type confusion after ALTER ... SET DATA TYPE executes arbitrary code"
+    },
+    {
+      "id": "CVE-2026-120148",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-120148/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "core server",
+      "cvss": 8.1,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "description": "PostgreSQL extended-statistics pseudo-type confusion executes arbitrary code"
+    },
+    {
+      "id": "CVE-2026-14661",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-14661/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "contrib module",
+      "cvss": 8.1,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H",
+      "description": "PostgreSQL dblink and subscriptions can append to arbitrary files"
+    },
+    {
+      "id": "CVE-2026-116325",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-116325/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12"
+      ],
+      "component": "client",
+      "cvss": 8.0,
+      "vector": "AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+      "description": "PostgreSQL reindexdb index name quoting allows SQL injection"
+    },
+    {
+      "id": "CVE-2026-120153",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-120153/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "core server",
+      "cvss": 7.2,
+      "vector": "AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "description": "PostgreSQL extension-script substitutions allow SQL injection through object names"
+    },
+    {
+      "id": "CVE-2026-116313",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-116313/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18"
+      ],
+      "fixed_in": [
+        "18.7"
+      ],
+      "component": "client",
+      "cvss": 7.2,
+      "vector": "AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "description": "PostgreSQL \"vacuumdb --missing-stats-only\" lets a database owner execute code as the vacuumdb user"
+    },
+    {
+      "id": "CVE-2026-6467",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-6467/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "core server",
+      "cvss": 7.2,
+      "vector": "AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "description": "PostgreSQL extension script schema mishandling executes arbitrary SQL"
+    },
+    {
+      "id": "CVE-2026-116333",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-116333/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12"
+      ],
+      "component": "core server",
+      "cvss": 6.5,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "description": "PostgreSQL parallel B-tree array scan reads beyond array bounds"
+    },
+    {
+      "id": "CVE-2026-116312",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-116312/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "core server",
+      "cvss": 5.4,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N",
+      "description": "PostgreSQL MERGE can place the wrong row in a trigger transition table"
+    },
+    {
+      "id": "CVE-2026-116311",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-116311/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "core server",
+      "cvss": 5.4,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N",
+      "description": "PostgreSQL DROP OWNED can remove restrictive row security policies from non-owned tables"
+    },
+    {
+      "id": "CVE-2026-16237",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-16237/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "core server",
+      "cvss": 5.4,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N",
+      "description": "PostgreSQL INSERT ... ON CONFLICT can read or modify rows despite auto-updatable view WHERE condition"
+    },
+    {
+      "id": "CVE-2026-116322",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-116322/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18"
+      ],
+      "fixed_in": [
+        "18.7"
+      ],
+      "component": "core server",
+      "cvss": 5.3,
+      "vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+      "description": "PostgreSQL pre-authentication cancel request can leak a spinlock"
+    },
+    {
+      "id": "CVE-2026-120154",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-120154/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "core server",
+      "cvss": 4.3,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "description": "PostgreSQL INSERT ... ON CONFLICT can read rows despite row security policies"
+    },
+    {
+      "id": "CVE-2026-120152",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-120152/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16"
+      ],
+      "component": "core server",
+      "cvss": 4.3,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "description": "PostgreSQL pg_show_all_settings() use-after-free discloses memory"
+    },
+    {
+      "id": "CVE-2026-120146",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-120146/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "core server",
+      "cvss": 4.3,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N",
+      "description": "PostgreSQL REASSIGN OWNED bypasses role SET and CREATEDB checks"
+    },
+    {
+      "id": "CVE-2026-116327",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-116327/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "core server",
+      "cvss": 4.3,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "description": "PostgreSQL security_barrier analysis can expose hidden values through indirect expressions"
+    },
+    {
+      "id": "CVE-2026-116321",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-116321/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "core server",
+      "cvss": 4.3,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "description": "PostgreSQL unterminated name value discloses server memory"
+    },
+    {
+      "id": "CVE-2026-116310",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-116310/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12"
+      ],
+      "component": "core server",
+      "cvss": 4.3,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "description": "PostgreSQL COPY error context uses freed field storage"
+    },
+    {
+      "id": "CVE-2026-116308",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-116308/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "contrib module",
+      "cvss": 4.3,
+      "vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "description": "PostgreSQL dict_int reads beyond zero-length tokens"
+    },
+    {
+      "id": "CVE-2026-16240",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-16240/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "client",
+      "cvss": 3.7,
+      "vector": "AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N",
+      "description": "PostgreSQL pg_basebackup can use backup manifest content as a format string"
+    },
+    {
+      "id": "CVE-2026-116303",
+      "url": "https://www.postgresql.org/support/security/CVE-2026-116303/",
+      "announcement_url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "affected": [
+        "18",
+        "17",
+        "16",
+        "15"
+      ],
+      "fixed_in": [
+        "18.7",
+        "17.12",
+        "16.16",
+        "15.20"
+      ],
+      "component": "core server",
+      "cvss": 3.1,
+      "vector": "AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "description": "PostgreSQL foreign key and JSON conversions bypass EXECUTE privilege on cast functions"
+    }
+  ],
+  "news": [
+    {
+      "title": "CERN PGDay 2027: Schedule Published",
+      "url": "https://www.postgresql.org/about/news/cern-pgday-2027-schedule-published-3457/",
+      "posted": "2026-12-02",
+      "author": "Swiss PostgreSQL Users Group",
+      "categories": [
+        "Community Conferences"
+      ],
+      "summary": "Seven PostgreSQL talks, one track, one day at CERN. Registration is open until 8 February. CERN PGDay 2027 A day …"
+    },
+    {
+      "title": "Seqora: a desktop client for PostgreSQL, with a free EXPLAIN visualizer",
+      "url": "https://www.postgresql.org/about/news/seqora-a-desktop-client-for-postgresql-with-a-free-explain-visualizer-3458/",
+      "posted": "2026-12-02",
+      "author": "Seqora",
+      "categories": [
+        "Related Proprietary"
+      ],
+      "summary": "Seqora is a new desktop client for PostgreSQL, for Windows, macOS 12 or later and Linux. It also connects to …"
+    },
+    {
+      "title": "pgDay Paris 2027: A PostgreSQL rendezvous in Paris",
+      "url": "https://www.postgresql.org/about/news/pgday-paris-2027-a-postgresql-rendezvous-in-paris-3455/",
+      "posted": "2026-11-30",
+      "author": "pgDay Paris",
+      "categories": [
+        "Community Conferences"
+      ],
+      "summary": "pgDay Paris 2027 returns on Thursday, March 18, 2027, at the Paris Marriott Opera Ambassador. Whether you work with PostgreSQL …"
+    },
+    {
+      "title": "arcodash 0.2: open-source SQL dashboards with scheduled data checks, with PostgreSQL support",
+      "url": "https://www.postgresql.org/about/news/arcodash-02-open-source-sql-dashboards-with-scheduled-data-checks-with-postgresql-support-3453/",
+      "posted": "2026-11-30",
+      "author": "arcodash",
+      "categories": [
+        "Related Open Source"
+      ],
+      "summary": "arcodash is a new open-source (AGPL-3.0) project for SQL dashboards and data checks. You write SQL against a data source, …"
+    },
+    {
+      "title": "Code of Conduct Committee Seeking New Volunteers",
+      "url": "https://www.postgresql.org/about/news/code-of-conduct-committee-seeking-new-volunteers-3454/",
+      "posted": "2026-11-26",
+      "author": "PostgreSQL Code of Conduct Committee",
+      "categories": [
+        "Community"
+      ],
+      "summary": "This message is being sent from the Community Code of Conduct Committee, with the approval of the Core Team. As …"
+    },
+    {
+      "title": "Announcing the first Distributed E-Maj version.",
+      "url": "https://www.postgresql.org/about/news/announcing-the-first-distributed-e-maj-version-3452/",
+      "posted": "2026-11-24",
+      "author": "Philippe Beaudoin",
+      "categories": [
+        "Related Open Source"
+      ],
+      "summary": "We are very glad to announce the Distributed E-Maj 0.9.1 version. Distributed E-Maj is an add-on to the E-Maj solution …"
+    },
+    {
+      "title": "PGConf.dev 2027 Call for Proposals is Open",
+      "url": "https://www.postgresql.org/about/news/pgconfdev-2027-call-for-proposals-is-open-3451/",
+      "posted": "2026-11-23",
+      "author": "Slonik Events Canada",
+      "categories": [
+        "Community Conferences"
+      ],
+      "summary": "PGConf.dev 2027 (May 11-14, 2027, Montréal, CA), aka PostgreSQL Developer Conference 2027, is the annual gathering of PostgreSQL community organizers, …"
+    },
+    {
+      "title": "Nordic PGDay 2027 - Call for Papers & Sponsors!",
+      "url": "https://www.postgresql.org/about/news/nordic-pgday-2027-call-for-papers-sponsors-3450/",
+      "posted": "2026-11-22",
+      "author": "Nordic PGDay",
+      "categories": [
+        "Community Conferences"
+      ],
+      "summary": "We are pleased to announce that the Call for Papers for Nordic PGDay 2027 is now open. The conference will …"
+    },
+    {
+      "title": "WAL-G 3.0.10 released",
+      "url": "https://www.postgresql.org/about/news/wal-g-3010-released-3448/",
+      "posted": "2026-11-18",
+      "author": "WAL-G",
+      "categories": [
+        "Related Open Source"
+      ],
+      "summary": "The WAL-G team is pleased to announce the release of WAL-G 3.0.10. WAL-G is an open-source backup and recovery tool …"
+    },
+    {
+      "title": "pgjumbo: a new free desktop client for PostgreSQL",
+      "url": "https://www.postgresql.org/about/news/pgjumbo-a-new-free-desktop-client-for-postgresql-3444/",
+      "posted": "2026-11-18",
+      "author": "pgjumbo",
+      "categories": [
+        "Related Proprietary"
+      ],
+      "summary": "pgjumbo is a new desktop client for PostgreSQL 12+, free to use, for Windows, macOS and Linux, with query, data …"
+    },
+    {
+      "title": "pgSherpa: a free PostgreSQL monitoring companion for macOS",
+      "url": "https://www.postgresql.org/about/news/pgsherpa-a-free-postgresql-monitoring-companion-for-macos-3446/",
+      "posted": "2026-11-18",
+      "author": "CortexRidge",
+      "categories": [
+        "Related Proprietary"
+      ],
+      "summary": "CortexRidge has released pgSherpa, a free desktop companion for PostgreSQL on macOS, now available on the Mac App Store. pgSherpa …"
+    },
+    {
+      "title": "PG_CVE 1.1.1 Released",
+      "url": "https://www.postgresql.org/about/news/pg_cve-111-released-3443/",
+      "posted": "2026-11-17",
+      "author": "Meob PostgreSQL Tools",
+      "categories": [
+        "Related Open Source"
+      ],
+      "summary": "We are pleased to announce the release 1.1.1 of PG_CVE, a lightweight tool designed to provide DBAs and system administrators …"
+    },
+    {
+      "title": "pg_fastload 1.0.0 released: parallel bulk loading for PostgreSQL",
+      "url": "https://www.postgresql.org/about/news/pg_fastload-100-released-parallel-bulk-loading-for-postgresql-3445/",
+      "posted": "2026-11-17",
+      "author": "pg_fastload",
+      "categories": [
+        "Related Open Source"
+      ],
+      "summary": "pg_fastload 1.0.0 is a parallel bulk loader for PostgreSQL, 1.58x faster than the best pg_bulkload mode and 6.07x faster than …"
+    },
+    {
+      "title": "Apache Cloudberry 2.2.0 Released: PostgreSQL-Based MPP Database Moves to the PostgreSQL 14.10 Kernel",
+      "url": "https://www.postgresql.org/about/news/apache-cloudberry-220-released-postgresql-based-mpp-database-moves-to-the-postgresql-1410-kernel-3440/",
+      "posted": "2026-11-17",
+      "author": "Apache Cloudberry",
+      "categories": [
+        "Related Open Source"
+      ],
+      "summary": "The Apache Cloudberry (Incubating) community is pleased to announce the release of Apache Cloudberry 2.2.0, the latest version of its …"
+    },
+    {
+      "title": "Navicat Introduces Navicat 18 for PostgreSQL: Experience Enterprise-Grade PostgreSQL Database Management and Development",
+      "url": "https://www.postgresql.org/about/news/navicat-introduces-navicat-18-for-postgresql-experience-enterprise-grade-postgresql-database-management-and-development-3441/",
+      "posted": "2026-11-17",
+      "author": "PremiumSoft Cyber Tech Ltd",
+      "categories": [
+        "Related Proprietary"
+      ],
+      "summary": "Navicat, a leading provider of powerful database management and development software, is proud to unveil Navicat 18 for PostgreSQL, an …"
+    },
+    {
+      "title": "Datasentinel 2026.10 released with AI Connector",
+      "url": "https://www.postgresql.org/about/news/datasentinel-202610-released-with-ai-connector-3400/",
+      "posted": "2026-11-15",
+      "author": "Datasentinel",
+      "categories": [
+        "Related Proprietary"
+      ],
+      "summary": "Datasentinel 2026.10, the new release of our PostgreSQL monitoring and troubleshooting platform, is now available. It introduces AI Connector, which …"
+    }
+  ],
+  "versions": [
+    {
+      "major": "19",
+      "current_minor": "19.0",
+      "supported": true,
+      "first_release": "2026-11-19",
+      "final_release": "2031-11-19"
+    },
+    {
+      "major": "18",
+      "current_minor": "18.7",
+      "supported": true,
+      "first_release": "2025-09-25",
+      "final_release": "2030-11-14"
+    },
+    {
+      "major": "17",
+      "current_minor": "17.12",
+      "supported": true,
+      "first_release": "2024-09-26",
+      "final_release": "2029-11-08"
+    },
+    {
+      "major": "16",
+      "current_minor": "16.16",
+      "supported": true,
+      "first_release": "2023-09-14",
+      "final_release": "2028-11-09"
+    },
+    {
+      "major": "15",
+      "current_minor": "15.20",
+      "supported": true,
+      "first_release": "2022-10-13",
+      "final_release": "2027-11-11"
+    },
+    {
+      "major": "14",
+      "current_minor": "14.25",
+      "supported": false,
+      "first_release": "2021-09-30",
+      "final_release": "2026-11-12"
+    }
+  ],
+  "upcoming_eol": [
+    {
+      "major": "15",
+      "current_minor": "15.20",
+      "supported": true,
+      "first_release": "2022-10-13",
+      "final_release": "2027-11-11"
+    }
+  ],
+  "eol_in_window": [
+    {
+      "major": "14",
+      "current_minor": "14.25",
+      "supported": false,
+      "first_release": "2021-09-30",
+      "final_release": "2026-11-12"
+    }
+  ],
+  "roadmap": {
+    "next_minors": [
+      "2027-02-11",
+      "2027-05-13",
+      "2027-08-12",
+      "2027-11-11"
+    ],
+    "next_major": "20",
+    "next_major_target": "September 2027"
+  },
+  "minor_release_this_week": null
+}
