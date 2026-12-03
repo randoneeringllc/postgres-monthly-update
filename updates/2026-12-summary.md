@@ -16,8 +16,11 @@ Nordic PGDay 2027 is looking for speakers and sponsors. This month's update give
 
 For members who would rather volunteer than give a talk, the PostgreSQL Code of Conduct Committee is looking for new volunteers.
 
+
+
 ## Links
 
+- [pgUS Monthly Postgres Report Detailed Summary](https://github.com/randoneeringllc/postgres-monthly-update/blob/main/updates/2026-12.md)
 - [November security and minor releases, plus Postgres 19 RC 2](https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/)
 - [Postgres 19 release announcement](https://www.postgresql.org/about/news/postgresql-19-released-3449/)
 - [PGConf.dev call for proposals](https://www.postgresql.org/about/news/pgconfdev-2027-call-for-proposals-is-open-3451/)
