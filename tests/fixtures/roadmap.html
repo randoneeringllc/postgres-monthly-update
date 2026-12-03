@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+ <head>
+  <title>PostgreSQL: Roadmap</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta http-equiv="Content-Type" content="text/xhtml; charset=utf-8" />
+   
+  <meta name="theme-color" content="#336791"/>
+  <meta name="copyright" content="The PostgreSQL Global Development Group" />
+  <link href="/media/css/fontawesome.css?aea0bc1f" rel="stylesheet">
+  <link rel="stylesheet" href="/media/css/bootstrap-4.4.1.min.css">
+  <link rel="shortcut icon" href="/favicon.ico" />
+  
+  <link rel="stylesheet" type="text/css" href="/dyncss/base.css?aea0bc1f">
+
+  <script src="/media/js/theme.js?aea0bc1f"></script>
+
+  
+  </head>
+  <body>
+    <div class="container-fluid">
+      <div class="row justify-content-md-center">
+        <div class="col">
+          <!-- Header -->
+          <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <a class="navbar-brand p-0" href="/">
+              <img class="logo" src="/media/img/about/press/elephant.png" alt="PostgreSQL Elephant Logo">
+            </a>
+            <input type="checkbox" id="navbar-toggler" aria-controls="pgNavbar" aria-expanded="false" aria-label="Toggle navigation">
+            <label for="navbar-toggler" id="navbar-toggler-label" class="navbar-toggler" tabindex="0"><span class="navbar-toggler-icon"></span></label>
+            <div class="navbar-collapse" id="pgNavbar">
+              <ul class="navbar-nav mr-auto">
+                <li class="nav-item p-2"><a href="/" title="Home">Home</a></li>
+                <li class="nav-item p-2"><a href="/about/" title="About">About</a></li>
+                <li class="nav-item p-2"><a href="/download/" title="Download">Download</a></li>
+                <li class="nav-item p-2"><a href="/docs/" title="Documentation">Documentation</a></li>
+                <li class="nav-item p-2"><a href="/community/" title="Community">Community</a></li>
+                <li class="nav-item p-2"><a href="/developer/" title="Developers">Developers</a></li>
+                <li class="nav-item p-2"><a href="/support/" title="Support">Support</a></li>
+                <li class="nav-item p-2"><a href="/about/donate/" title="Donate">Donate</a></li>
+                <li class="nav-item p-2"><a href="/account/" title="Your account">Your account</a></li>
+              </ul>
+              <form role="search" method="get" action="/search/">
+                <div class="input-group">
+                  <input id="q" name="q" type="text" size="20" maxlength="255" accesskey="s"  class="form-control" placeholder="Search for...">
+                  <span class="input-group-btn">
+                    <button class="btn btn-default" type="submit"><i class="fas fa-search"></i></button>
+                  </span>
+                </div><!-- /input-group -->
+              </form>
+              <form id="form-theme" class="form-inline d-none">
+                <button id="btn-theme" class="btn btn-default ml-1" type="button"></button>
+              </form>
+            </div>
+          </nav>
+        </div>
+      </div>
+      <div class="row justify-content-center pg-shout-box">
+        <div class="col text-white text-center">November 19, 2026: <a href="/about/news/postgresql-19-released-3449/">PostgreSQL 19 Released!</a>
+
+</div>
+      </div>
+    </div>
+    
+<div class="container-fluid margin">
+  <div class="row">
+    <div class="col-lg-2">
+      <div id="pgSideWrap">
+       
+       <div id="pgSideNav">
+         <h2>Quick Links</h2>
+
+         <ul>
+           
+           
+           <li><a href="/developer/">Developers</a>
+            
+            
+           
+           </li>
+           <li><a href="/developer/core/">Core Team</a>
+            
+            
+           
+           </li>
+           <li><a href="/developer/committers/">Committers</a>
+            
+            
+           
+           </li>
+           <li><a href="/developer/roadmap/">Roadmap</a>
+            
+            
+           
+           </li>
+           <li><a href="/developer/coding/">Coding</a>
+            
+            
+           
+           </li>
+           <li><a href="https://commitfest.postgresql.org">CommitFests</a>
+            
+            
+           
+           </li>
+           <li><a href="/developer/testing/">Testing</a>
+            
+             <ul>
+             
+              <li class="last-child"><a href="/developer/beta/">Beta Information</a></li>
+             
+             </ul>
+            
+            
+           
+           </li>
+           <li><a href="/list/">Mailing Lists</a>
+            
+            
+           
+           </li>
+           <li><a href="https://wiki.postgresql.org/wiki/Developer_FAQ">Developer FAQ</a>
+            
+            
+           
+           </li>
+           <li class="last-child"><a href="/developer/related-projects/">Related Projects</a>
+            
+            
+           </li>
+            
+           
+        </ul>
+
+       </div>
+       
+      </div> <!-- pgSideWrap -->
+    </div>
+    <div class="col-lg-10">
+      <div id="pgContentWrap">
+        
+
+<h1>Roadmap <i class="fas fa-road"></i></h1>
+
+<p>PostgreSQL is a noncommercial, all volunteer, free software project, and as
+such there is no formal list of feature requirements required for development.
+We enjoy allowing developers to explore the topics of their choosing, though
+we also ensure that all new features committed to PostgreSQL are thoroughly
+vetted by our community of contributors and committers.
+</p>
+
+<h2>Upcoming minor releases</h2>
+<p>
+The PostgreSQL project aims to make <em>at least</em> one minor release every quarter,
+on a predefined schedule. If it becomes necessary due to an important bugfix or
+security issue, more releases will be made between these dates, so this list should
+be considered a minimum. At each of these dates, a new minor release will be made
+for each <a href="/support/versioning/">supported version</a>.
+</p>
+<p>
+The target date for these releases are, unless otherwise stated, the second
+Thursday of February, May, August, and November. The current schedule for upcoming
+releases is:
+</p>
+<ul>
+  <li>February 11th, 2027</li>
+  <li>May 13th, 2027</li>
+  <li>August 12th, 2027</li>
+  <li>November 11th, 2027</li>
+</ul>
+
+<h2>Next major release</h2>
+
+<p>
+  The next major release of PostgreSQL is planned to be the 20 release. This
+  release is planned for September 2027.
+</p>
+
+<p>While there are no formal requirements for each PostgreSQL release, there
+are several places you can look to find out more information on upcoming
+features:</p>
+<ul>
+	<li>General <a href="https://wiki.postgresql.org/wiki/Development_information" target="_blank" rel="noopener">development information</a> - A wiki page about various aspects of the PostgreSQL development process</li>
+	<li>Information about the current <a href="https://commitfest.postgresql.org/" target="_blank" rel="noopener">CommitFest</a> - An overview about the status on patches for the current commitfest</li>
+</ul>
+
+      </div> <!-- pgContentWrap -->
+    </div>
+  </div>
+</div>
+
+    <!-- Footer -->
+    <footer id="footer">
+      <!-- Copyright -->
+      <div class="container">
+        <a href="/about/policies/">Policies</a> |
+        <a href="/about/policies/coc/">Code of Conduct</a> |
+        <a href="/about/">About PostgreSQL</a> |
+        <a href="/about/contact/">Contact</a><br/>
+        <p>Copyright &copy; 1996-2026 The PostgreSQL Global Development Group</p>
+      </div>
+    </footer>
+    <script src="/media/js/main.js?aea0bc1f"></script>
+
+  </body>
+</html>
