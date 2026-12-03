@@ -4,5 +4,5 @@ __pycache__/
 .ruff_cache/
 
 # Agent planning and review scratch
-.superpowers/
 docs/superpowers/
+openspec/
