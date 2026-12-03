@@ -43,3 +43,24 @@ def test_parse_security_rejects_wrong_column_count() -> None:
     html = "<table><tbody><tr><td>a</td><td>b</td></tr></tbody></table>"
     with pytest.raises(SourceParseError, match="5 columns"):
         parse_security(html)
+
+
+def test_parse_security_rejects_announcement_without_cve_link() -> None:
+    html = (
+        '<table><tbody><tr><td><a href="/news/">Announcement</a></td>'
+        "<td>18</td><td>18.7</td><td>core server</td><td>description</td>"
+        "</tr></tbody></table>"
+    )
+    with pytest.raises(SourceParseError, match="expected CVE link in first column"):
+        parse_security(html)
+
+
+def test_parse_security_rejects_bad_cvss_score() -> None:
+    html = (
+        '<table><tbody><tr><td><a href="/cve/">CVE-2026-1234</a></td>'
+        '<td>18</td><td>18.7</td><td><a href="/score/">N/A</a></td>'
+        "<td>description</td></tr></tbody></table>"
+    )
+    with pytest.raises(SourceParseError, match="bad CVSS score 'N/A'") as exc_info:
+        parse_security(html)
+    assert isinstance(exc_info.value.__cause__, ValueError)

@@ -13,21 +13,29 @@ def _split(text: str) -> list[str]:
 
 def _parse_row(cells: list[LexborNode], url: str) -> Cve:
     links = cells[0].css("a")
-    if not links:
+    cve_link = next((a for a in links if a.text().strip().startswith("CVE-")), None)
+    if cve_link is None:
         raise SourceParseError(url, "expected CVE link in first column")
     announcement = next((a for a in links if a.text().strip() == "Announcement"), None)
     score = cells[3].css_first("a")
+    cvss = None
+    if score is not None:
+        text = score.text().strip()
+        try:
+            cvss = float(text)
+        except ValueError as exc:
+            raise SourceParseError(url, f"bad CVSS score {text!r}") from exc
     vector = cells[3].css_first("span.cvssvector")
     return Cve(
-        id=squash(links[0].text()),
-        url=absolute(links[0], url),
+        id=squash(cve_link.text()),
+        url=absolute(cve_link, url),
         announcement_url=absolute(announcement, url)
         if announcement is not None
         else None,
         affected=_split(cells[1].text()),
         fixed_in=_split(cells[2].text()),
         component=squash(cells[3].text(deep=False)),
-        cvss=float(score.text().strip()) if score is not None else None,
+        cvss=cvss,
         vector=squash(vector.text()) if vector is not None else None,
         description=squash(cells[4].text(deep=False)),
     )
