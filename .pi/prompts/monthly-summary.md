@@ -18,6 +18,8 @@ Write the Postgres update talk track for the pgUS Community Development Committe
    - Next scheduled minor and next major from `roadmap`.
    - 2-3 items from `news` most relevant to a US user group: open CFPs with deadlines, volunteer calls, US events.
 5. Rules:
-   - Use only facts and URLs from the JSON. If something is missing, say so; never fill gaps.
-   - Plain spoken sentences, no tables. No em dashes.
+   - Use only facts and URLs from the JSON.
+     If something is missing, say so; never fill gaps.
+   - Plain spoken sentences, no tables.
+     No em dashes.
    - Dates as `Dec 8, 2026`.

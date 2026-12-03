@@ -7,10 +7,10 @@ Meetings fall on the 2nd Tuesday of each month.
 
 ```bash
 uv sync
-uv run pgmonthly 2026-12
+uv run pgmonthly 2027-01
 ```
 
-- Writes `updates/2026-12.json` (agent contract) and `updates/2026-12.md` (draft).
+- Writes `updates/2027-01.json` (agent contract) and `updates/2027-01.md` (draft).
 - Default window runs from the previous meeting to the day before this one.
 - Override with `--since YYYY-MM-DD` and `--until YYYY-MM-DD`.
 - Refuses to overwrite an existing draft; pass `--force` to regenerate.

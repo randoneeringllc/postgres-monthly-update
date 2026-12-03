@@ -129,7 +129,7 @@ Build rules:
 - HTTP failures raise with URL and status.
 - JSON and markdown are written only after a full build.
 - Refuses to overwrite an existing `updates/YYYY-MM.md` unless `--force` is passed.
-- Markdown is written first with exclusive create; JSON is written only after the markdown succeeds.
+- Markdown is written first with exclusive create unless `--force` is passed; JSON is written only after the markdown succeeds.
 
 ## Testing
 
